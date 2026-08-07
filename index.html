@@ -1,34 +1,37 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cadastro do Atleta</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AJR</title>
+
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <container>
-        <section>
-            <div id="texto">
-                <h1>Cadastro do Atleta</h1>
-                <p>Somos a Melhor Escola de Volei</p>
-            </div>
-  
-        </section>
-           <form>
-            <label for="nome">Nome do Atleta:</label>
-            <input type="text">
+  <main id="container">
+    <section id="bola">
+      <div id="volei">
+        <h1>Cadastro da Seletiva</h1>
+        <p>Formando Atletas para o Alto Nivel</p>
+      </div>
 
-            <label for="email">Numero da Camisa:</label>
-            <input type="email" >
+      <form >
+        <div id="AJR">
+          <label><span>Nome do Atleta</span><input type="text" name="name" required></label>
+          <label><span>Numero para a Camiseta</span><input type="text" name="name required></label>
+          <label><span>CPF do Atleta</span><input type="password" name="password" required minlength="8"></label>
+          <label><span>Confirmar CPF</span><input type="password" name="confirmPassword" required minlength="8"></label>
+          <label><span>Data de nascimento</span><input type="date" name="dob"></label>
+          <label><span>Qual sera seu Sub 17,18,19</span><input type="tel" name="phone"></label>
+        </div>
 
-            <label for="senha">Posição:</label>
-            <input type="password" >
+        <label class="terms"><input type="checkbox" name="terms" required> Aceito os termos de uso</label>
 
-            <button type="submit">Entrar no Time</button>
-        </form>
-    </container>
-
-
-
+        <button type="submit" class="btn">Entrar na Seletiva</button>
+        <div id="formMessage" class="message" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
 </body>
 </html>
