@@ -1,10 +1,10 @@
 :root{
-  --bg1:#6a11cb;
-  --bg2:#2575fc;
+  --bg1:#cb1111;
+  --bg2:#eefc25;
   --card:#ff
   ffff22;
-  --glass:#ffffff12;
-  --accent:#9b6bff;--text:#0f1724;
+  --glass:#cb1111;
+  --accent:#000000;--text:#cb1111;
 }
 
 *{
@@ -18,4 +18,15 @@ body{
     justify-content: center;
     padding: 40px;
     align-items: center;
+}
+
+
+button.btn {
+    background-color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 10px;
+    height: 35px;
+    width: 112px;
+    color: rgb(252, 252, 252);
+    font-weight: 200;
 }
