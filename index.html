@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AJR</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main id="container">
+    <section id="bola">
+      <div id="volei">
+        <h1>Cadastro da Seletiva</h1>
+        <p>Formando Atletas para o Alto Nivel</p>
+      </div>
+
+      <form >
+        <div id="AJR">
+          <label><span>Nome do Atleta</span><input type="text" name="name" placeholder="Digite seu nome" required></label>
+          <label><span>Numero para a Camiseta</span><input type="text" name="shirt_number" placeholder="Ex: 10" required></label>
+          <label><span>CPF do Atleta</span><input type="password" name="cpf" placeholder="000.000.000-00" required></label>
+          <label><span>Confirmar CPF</span><input type="password" name="confirmPassword" required minlength="8"></label>
+          <label><span>Data de nascimento</span><input type="date" name="dob"></label>
+          <label><span>Qual sera seu Sub 17,18,19</span><input type="tel" name="phone"></label>
+        </div>
+
+        <label class="terms"><input type="checkbox" name="terms" required> Aceito os termos de uso</label>
+
+        <button type="submit" class="btn">Entrar na Seletiva</button>
+        <div id="formMessage" class="message" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
